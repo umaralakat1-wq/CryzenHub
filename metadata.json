@@ -1,0 +1,8 @@
+{
+  "name": "Cryzen Studio",
+  "description": "Official Cryzen Studio hub — watch on YouTube, join the Discord community, visit the Roblox profile, and follow on Instagram.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
