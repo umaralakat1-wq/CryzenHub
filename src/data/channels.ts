@@ -15,8 +15,8 @@ export const STUDIO_CHANNELS: StudioChannel[] = [
   {
     id: 'discord',
     name: 'Discord',
-    handle: 'discord.gg/6g2xW2wVb',
-    url: 'https://discord.gg/6g2xW2wVb',
+    handle: 'discord.gg/938B7dABe',
+    url: 'https://discord.gg/938B7dABe',
   },
   {
     id: 'instagram',

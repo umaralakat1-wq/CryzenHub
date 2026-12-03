@@ -9,9 +9,10 @@ import { BrandIcon } from './components/BrandIcons';
 import { ParticleOverlay } from './components/ParticleOverlay';
 import { STUDIO_CHANNELS } from './data/channels';
 import { ambientMusic } from './utils/ambientMusic';
+import backdropImg from './assets/images/hero_cryzen_studio_1795415519144.jpg';
 
-const LOGO_SRC = '/assets/aistudio/Chibi_Horned_Avatar_in_Red_Glow_27002ed5.png';
-const BACKDROP_SRC = '/src/assets/images/hero_cryzen_studio_1795415519144.jpg';
+const LOGO_SRC = `${import.meta.env.BASE_URL}assets/aistudio/Chibi_Horned_Avatar_in_Red_Glow_27002ed5.png`;
+const BACKDROP_SRC = backdropImg;
 
 export default function App() {
   const [entered, setEntered] = useState(false);
